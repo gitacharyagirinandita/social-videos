@@ -1,4 +1,4 @@
-# 21 Dec 2026 – DRAFT (awaiting Girinandita's "yes, confirmed")
+# 21 Dec 2026 – APPROVED by Girinandita, scheduled in Buffer 6:30 / 7:30 / 8:30 PM IST (IG, FB, LinkedIn)
 Theme: Science Lab Notebook (graph-paper white 246,250,255 / electric blue 30,100,255 / lime 150,215,30 / tomato 255,88,64 / sun 255,196,30 / ink navy 18,28,60; ring-binder lab notebook + experiment cards; 3 PM on warm cream graph paper with polaroid photo)
 Topic: Little scientist – turn every "Why?" into a 10-minute home experiment with AI (shortest days of the year hook)
 
